@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "296523467334",
+    "project_id": "cleardeal-app",
+    "storage_bucket": "cleardeal-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296523467334:android:78443a962951b1b13f1847",
+        "android_client_info": {
+          "package_name": "com.example.cleardeal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyyxkF-IIle5uP07Abb-oz5-v-YE8UxL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296523467334:android:7594d9705f70152d3f1847",
+        "android_client_info": {
+          "package_name": "com.example.cleardeal1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyyxkF-IIle5uP07Abb-oz5-v-YE8UxL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
