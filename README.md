@@ -36,6 +36,9 @@ ClearDeal is a real-time secondhand marketplace mobile application developed usi
 # 📫 Contact
 
 👨‍💻 Aakash R
+
 📧 Email: [aakashr3002@gmail.com](mailto:aakashr3002@gmail.com)
+
 💻 Website: https://aakashr3007.github.io/aakash.github.io/
+
 🔗 LinkedIn: https://www.linkedin.com/in/aakashr076
